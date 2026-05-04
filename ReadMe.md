@@ -6,7 +6,7 @@ Atualmente estou cursando **Análise e Desenvolvimento de Sistemas** e trabalhan
 ---
 
 ## 🔧 Tecnologias e Ferramentas
-- **Backend**: Java, Spring Boot, Typescript, JavaScript, AdonisJS APIs REST e SOAP
+- **Backend**: Java, Spring Boot, Typescript, JavaScript, AdonisJS
 - **Banco de dados**: MongoDB, Postgres, Microsoft SQL Server
 - **Ferramentas**: Git, GitHub
 
