@@ -1,58 +1,56 @@
-# Olá, eu sou Lucas! 👋
+# Lucas Andrade 👋
 
-## Desenvolvedor Back-End 🚀
-Atualmente estou cursando **Análise e Desenvolvimento de Sistemas** e trabalhando em vários projetos, desde aplicativos web até sistemas completos. Focado em desenvolvimento backend com Java, Spring Boot, TypeScript, e AdonisJS.
+Desenvolvedor Back-End com foco em APIs REST, integrações de sistemas e automação.
+Trabalho principalmente com Java/Spring Boot e TypeScript/AdonisJS, com experiência
+em bancos relacionais e não-relacionais.
 
----
-
-## 🔧 Tecnologias e Ferramentas
-- **Backend**: Java, Spring Boot, Typescript, JavaScript, AdonisJS
-- **Banco de dados**: MongoDB, Postgres, Microsoft SQL Server
-- **Ferramentas**: Git, GitHub
+Finalizando graduação em Análise e Desenvolvimento de Sistemas (UNICEPLAC, mid-2026).
 
 ---
 
-## 💼 Projetos
-### Checkerly
-Um aplicativo para registrar presença em eventos com QR code, gerenciar participantes e emitir certificados. Tecnologias usadas:
-- **Frontend**: React, JavaScript
-- **Backend**: Java, Spring Boot
-- **Banco de dados**: MongoDB
+## 🛠️ Stack principal
 
-### Encurtador de URLs com Spring Boot
-API RESTful desenvolvida utilizando SpringBoot para encurtamento de URLs, oferecendo uma solução simples, rápida e eficiente.
----
-
-## 🌱 Estou aprendendo
-- JavaScript e TypeSript
-- Criação de aplicações utilizando AdonisJS
-- Melhoria contínua em APIs REST e sistemas web
-- Tecnologias usadas no Frontend, como React e Tailwind
-
-Seja bem-vindo(a) ao meu perfil! Sempre em busca de aprender e contribuir com projetos que fazem a diferença.
+**Backend:** Java, Spring Boot, TypeScript, AdonisJS v6
+**Banco de dados:** PostgreSQL, MongoDB, Microsoft SQL Server, Redis
+**Outros:** APIs REST, VineJS, Git, Docker
 
 ---
 
-## Linguagens e Frameworks que eu uso
+## 💼 Projetos em destaque
+
+### [AgendAI](https://github.com/LuScaAndrade/agendai) — Agendamento inteligente com IA
+Plataforma SaaS de agendamento automático via WhatsApp para pequenos negócios locais. Clínicas, barbearias e pet shops recebem e confirmam agendamentos sem intervenção manual. Arquitetura multi-tenant com PostgreSQL RLS, Evolution API e N8N.
+`TypeScript` `AdonisJS` `PostgreSQL` `Redis`
+
+### [Campo360](https://github.com/LuScaAndrade/campo360) — Gestão rural para pequenos produtores
+Sistema de gerenciamento agrícola desenvolvido como projeto final da faculdade. Backend com AdonisJS v6
+e frontend mobile com React Native/Expo.
+`TypeScript` `AdonisJS v6` `PostgreSQL` `Redis` `React Native`
+
+### [Checkerly](https://github.com/LuScaAndrade/Checkerly-Back) — Presença em eventos com QR Code
+Aplicativo para registro de presença, gestão de participantes e emissão de certificados.
+`Java` `Spring Boot` `MongoDB` `React`
+
+---
+
+## 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-lucas--andrade--vitorino-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-andrade-vitorino/)
+
+---
+
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring boot logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/adonisjs/adonisjs-original.svg" height="40" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/adonisjs/adonisjs-original.svg" height="40" alt="adonisjs logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" />
   <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="40" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" />
 </div>
-
----
-
-## Redes Sociais
-<a href="https://www.linkedin.com/in/lucas-andrade-vitorino/" target="_blank" rel="noopener noreferrer">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" 
-       width="52" 
-       height="40" 
-       alt="linkedin logo" />
-</a>
