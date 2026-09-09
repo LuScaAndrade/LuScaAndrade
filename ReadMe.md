@@ -18,7 +18,7 @@ Finalizando graduação em Análise e Desenvolvimento de Sistemas (UNICEPLAC, mi
 
 ## 💼 Projetos em destaque
 
-### [AgendAI](https://github.com/LuScaAndrade/agendai) — Agendamento inteligente com IA
+### [ZappexAgenda](https://github.com/LuScaAndrade/zappexagenda) — Agendamento inteligente com IA
 Plataforma SaaS de agendamento automático via WhatsApp para pequenos negócios locais. Clínicas, barbearias e pet shops recebem e confirmam agendamentos sem intervenção manual. Arquitetura multi-tenant com PostgreSQL RLS, Evolution API e N8N.
 `TypeScript` `AdonisJS` `PostgreSQL` `Redis`
 
